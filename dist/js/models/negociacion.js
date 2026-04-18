@@ -8,4 +8,16 @@ export class Negociacion {
         this.#cantidad = cantidad;
         this.#valor = valor;
     }
+
+    get fecha() {
+        return this.#fecha;
+    }
+
+    get cantidad() {
+        return this.#cantidad;
+    }
+
+    get valor() {
+        return this.#valor;
+    }
 }
