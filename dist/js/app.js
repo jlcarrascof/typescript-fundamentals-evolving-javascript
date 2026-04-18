@@ -1,1 +1,1 @@
-alert('Hello');
+import { Negociacion } from "./models/negociacion.js";
