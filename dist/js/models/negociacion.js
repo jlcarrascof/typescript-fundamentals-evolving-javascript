@@ -20,4 +20,8 @@ export class Negociacion {
     get valor() {
         return this.#valor;
     }
+
+    get total() {
+        return this.#cantidad * this.#valor;
+    }
 }
